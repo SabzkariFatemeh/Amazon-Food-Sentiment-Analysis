@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Data files (too large for GitHub)
+data/*.csv
+data/*.xlsx
+!data/sample.csv
+
+# Models (optional - can be large)
+models/*.pkl
+!models/sample.pkl
+
+# Images (keep them)
+# images/*.png
+
+# OS garbage
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
