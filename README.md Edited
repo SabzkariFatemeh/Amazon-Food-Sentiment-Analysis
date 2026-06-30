@@ -19,7 +19,8 @@ This is a **binary text classification** problem.
 
 **Source**
 
-Amazon Fine Food Reviews Dataset (Kaggle)
+## 📊 Dataset
+- **Source:** Kaggle — [Amazon Fine Food Reviews](https://www.kaggle.com/datasets/snap/amazon-fine-food-reviews)
 
 The original dataset contains more than **500,000 Amazon food reviews** collected over several years.
 
